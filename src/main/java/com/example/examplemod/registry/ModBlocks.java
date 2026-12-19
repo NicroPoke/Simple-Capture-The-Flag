@@ -17,7 +17,7 @@ public final class ModBlocks {
             () -> new CtfPointBlock(true, BlockBehaviour.Properties.of()
                     .mapColor(MapColor.COLOR_RED)
                     .noOcclusion()
-                    .strength(2.0F, 1200.0F)
+                    .strength(-1.0F, 1200.0F)
                     .sound(SoundType.STONE)
                     .pushReaction(PushReaction.BLOCK)));
 
@@ -25,7 +25,7 @@ public final class ModBlocks {
             () -> new CtfPointBlock(false, BlockBehaviour.Properties.of()
                     .mapColor(MapColor.COLOR_BLUE)
                     .noOcclusion()
-                    .strength(2.0F, 1200.0F)
+                    .strength(-1.0F, 1200.0F)
                     .sound(SoundType.STONE)
                     .pushReaction(PushReaction.BLOCK)));
 
